@@ -1,0 +1,114 @@
+[
+  {
+    "id": "marche",
+    "file": "assets/photos/marche.jpg",
+    "commons": "Marche Garoua Nord Cameroon.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Philippe Semanaz"
+  },
+  {
+    "id": "marouare-1",
+    "file": "assets/photos/marouare-1.jpg",
+    "commons": "Quartier Marouaré, Garoua, Cameroon - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "J.Nicolas KONDA YANS…"
+  },
+  {
+    "id": "marouare-2",
+    "file": "assets/photos/marouare-2.jpg",
+    "commons": "Quartier Marouaré, Garoua, Cameroon - panoramio (1).jpg",
+    "license": "CC BY 3.0",
+    "artist": "J.Nicolas KONDA YANS…"
+  },
+  {
+    "id": "roumde",
+    "file": "assets/photos/roumde.jpg",
+    "commons": "Roumde Adja, Garoua, Cameroon - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "J.Nicolas KONDA YANS…"
+  },
+  {
+    "id": "foulbere-1",
+    "file": "assets/photos/foulbere-1.jpg",
+    "commons": "Foulbere, Garoua, Cameroon - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "J.Nicolas KONDA YANS…"
+  },
+  {
+    "id": "foulbere-2",
+    "file": "assets/photos/foulbere-2.jpg",
+    "commons": "Foulbere, Garoua, Cameroon - panoramio (1).jpg",
+    "license": "CC BY 3.0",
+    "artist": "J.Nicolas KONDA YANS…"
+  },
+  {
+    "id": "yelwa",
+    "file": "assets/photos/yelwa.jpg",
+    "commons": "Yelwa, Garoua, Cameroon - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "J.Nicolas KONDA YANS…"
+  },
+  {
+    "id": "ville-1",
+    "file": "assets/photos/ville-1.jpg",
+    "commons": "Garoua - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "J.Nicolas KONDA YANS…"
+  },
+  {
+    "id": "ville-2",
+    "file": "assets/photos/ville-2.jpg",
+    "commons": "Garoua sous son ciel bleu.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Simbanematick"
+  },
+  {
+    "id": "ville-3",
+    "file": "assets/photos/ville-3.jpg",
+    "commons": "Paysage de Garoua Ciel bleu.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Simbanematick"
+  },
+  {
+    "id": "ville-4",
+    "file": "assets/photos/ville-4.jpg",
+    "commons": "Image de Garoua.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ibone08"
+  },
+  {
+    "id": "mosquee",
+    "file": "assets/photos/mosquee.jpg",
+    "commons": "Mosque central de garoua.jpg",
+    "license": "CC0",
+    "artist": "Mussa Adamu"
+  },
+  {
+    "id": "stade",
+    "file": "assets/photos/stade.jpg",
+    "commons": "Deux fans du football au Stade Omnisports Roumdé Adjia à Garoua au Cameroun.jpg",
+    "license": "CC0",
+    "artist": "Harouna674"
+  },
+  {
+    "id": "espace-vert",
+    "file": "assets/photos/espace-vert.jpg",
+    "commons": "Espace vert du restaurant garoua city.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "ZRA BLAISE"
+  },
+  {
+    "id": "resto",
+    "file": "assets/photos/resto.jpg",
+    "commons": "Restaurant garoua city.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "ZRA BLAISE"
+  },
+  {
+    "id": "biblio",
+    "file": "assets/photos/biblio.jpg",
+    "commons": "Bibliothèque alliance Française Cameroun de Garoua.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Aga hinmara messie"
+  }
+]

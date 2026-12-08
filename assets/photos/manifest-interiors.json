@@ -1,0 +1,121 @@
+[
+  {
+    "id": "chambre-1",
+    "file": "assets/photos/chambre-1.jpg",
+    "commons": "Chambre d'hôtes au musée royal de Baham.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Bolla Raïssa"
+  },
+  {
+    "id": "chambre-2",
+    "file": "assets/photos/chambre-2.jpg",
+    "commons": "Chambre à coucher au musée de Baham.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "MOUNKAMBOU LAURENT BRICE"
+  },
+  {
+    "id": "chambre-3",
+    "file": "assets/photos/chambre-3.jpg",
+    "commons": "Escapade Familiale à Baham, un Séjour Chaleureux à l'Hôtel du Musée.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "DILANE MIYO L'ANALYSTE"
+  },
+  {
+    "id": "chambre-4",
+    "file": "assets/photos/chambre-4.jpg",
+    "commons": "Intérieur d'une chambre d'hôte appelée chambre royale.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "AYANGMA BELEMENA"
+  },
+  {
+    "id": "chambre-5",
+    "file": "assets/photos/chambre-5.jpg",
+    "commons": "Intérieur domestique traditionnel.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "AYANGMA BELEMENA"
+  },
+  {
+    "id": "chambre-6",
+    "file": "assets/photos/chambre-6.jpg",
+    "commons": "Lit traditionnel Guiziga.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Harouna674"
+  },
+  {
+    "id": "sare",
+    "file": "assets/photos/sare.jpg",
+    "commons": "Intérieur d'un saré.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Xakran22"
+  },
+  {
+    "id": "salon-1",
+    "file": "assets/photos/salon-1.jpg",
+    "commons": "Salon VIP.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Franco237"
+  },
+  {
+    "id": "salon-2",
+    "file": "assets/photos/salon-2.jpg",
+    "commons": "Séjour agréable.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Franco237"
+  },
+  {
+    "id": "salon-3",
+    "file": "assets/photos/salon-3.jpg",
+    "commons": "Traditional living room setting.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Franco237"
+  },
+  {
+    "id": "salon-4",
+    "file": "assets/photos/salon-4.jpg",
+    "commons": "Place des hôtes.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Franco237"
+  },
+  {
+    "id": "salon-5",
+    "file": "assets/photos/salon-5.jpg",
+    "commons": "Meubles salon.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Mndetatsin"
+  },
+  {
+    "id": "maison-1",
+    "file": "assets/photos/maison-1.jpg",
+    "commons": "THE FAMILY HOUSE IN THE VILLAGE-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Max MBAKOP"
+  },
+  {
+    "id": "maison-2",
+    "file": "assets/photos/maison-2.jpg",
+    "commons": "THE FAMILY HOUSE IN THE VILLAGE-3.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Max MBAKOP"
+  },
+  {
+    "id": "maison-3",
+    "file": "assets/photos/maison-3.jpg",
+    "commons": "THE FAMILY HOUSE IN THE VILLAGE-5.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Max MBAKOP"
+  },
+  {
+    "id": "cour-1",
+    "file": "assets/photos/cour-1.jpg",
+    "commons": "A compound house.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Kwameghana"
+  },
+  {
+    "id": "cour-2",
+    "file": "assets/photos/cour-2.jpg",
+    "commons": "A typical residential compound house.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Kwameghana"
+  }
+]
